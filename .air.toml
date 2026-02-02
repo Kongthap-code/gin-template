@@ -1,0 +1,14 @@
+root = "."
+tmp_dir = "tmp"
+
+[build]
+cmd = "go build -o tmp/main ./cmd/server"
+entrypoint = ["./tmp/main"]
+
+include_ext = ["go"]
+exclude_dir = ["tmp", "vendor", ".git", "node_modules"]
+exclude_file = []
+
+delay = 500
+log = "info"
+clear = true
